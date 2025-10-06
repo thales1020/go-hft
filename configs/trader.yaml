@@ -1,0 +1,6 @@
+strategy: spreadtrader
+symbol: btcusdt
+spreadThreshold: 0.5
+tickIntervalMs: 100
+tradeSize: 0.001
+sellSpreadThreshold: 1.2
